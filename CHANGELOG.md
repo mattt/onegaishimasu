@@ -5,6 +5,26 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-21
+
+### Added
+
+- Start a publish workflow automatically at each new release's tag (#35)
+- Add an init command that sets up a repository for release automation in one step (#37)
+
+### Changed
+
+- Bump fast-xml-parser from 5.10.1 to 5.12.0 (#38)
+- Update the Actions toolkit to bundle Undici 6.29.1 (#40)
+- Bump fast-xml-parser from 5.12.0 to 5.12.1 (#42)
+- Update cross-spawn to 7.1.2 for GHSA-w3gc-668g-rf8f (#44)
+- Bump vite from 8.3.5 to 8.4.4 (#45)
+- Bump semver (#46)
+
+### Fixed
+
+- Ignore pull requests merged into non-default branches when building release notes (#39)
+
 ## [0.1.0] - 2026-10-26
 
 ### Added
